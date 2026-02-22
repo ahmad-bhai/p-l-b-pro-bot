@@ -2,7 +2,7 @@
     // =================== 1. CONFIGURATION ===================
     const projectID = "reactions-maker-site";
     const dbURL = `https://${projectID}-default-rtdb.firebaseio.com/users.json`;
-    const mainLogo = "https://i.ibb.co/Z69FyZ04/20251103-091451.png";
+    const mainLogo = "logo.png";
     const teleIcon = "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/2048px-Telegram_logo.svg.png";
     const waIcon = "https://www.freeiconspng.com/thumbs/logo-whatsapp-png/logo-whatsapp-png-pic-0.png";
     
@@ -70,7 +70,7 @@
                     </div>
                 </div>
 
-                <div style="margin-top: 15px; font-size: 12px; color: #777; font-weight: bold;">Made by @AhmadTrader3</div>
+                <div style="margin-top: 15px; font-size: 12px; color: #777; font-weight: bold;">Contact to unlock</div>
 
                 <button onclick="location.reload()" style="margin-top: 20px; width: 100%; background: black; color: white; border: none; padding: 12px; border-radius: 12px; font-weight: bold; cursor: pointer;">RETRY ACCESS</button>
             </div>
