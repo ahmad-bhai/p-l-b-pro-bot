@@ -3,7 +3,7 @@ const app = Express();
 
 app.use(Express.json());
 
-const BOT_TOKEN = process.env.BOT_TOKEN || "8675993475:AAHSrIFZrfSXVHVA7LXDdJX1R-enDs7Qh1k";
+const BOT_TOKEN = process.env.BOT_TOKEN || "8675993475:AAEajiDZOhpUeZIqaBwC5OO6mLybMG65bNI";
 const CHANNEL_LINK = "https://t.me/+IRoC27Xdw_k4ODA0"; // Apna link yahan badlein
 
 // Telegram Message Sending Helper Function
